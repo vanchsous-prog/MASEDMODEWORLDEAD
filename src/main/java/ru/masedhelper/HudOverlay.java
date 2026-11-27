@@ -123,6 +123,7 @@ public final class HudOverlay {
     }
 
     private static void text(class_332 g, class_310 mc, String value, int x, int y, int color) {
-        g.method_51433(mc.field_1772, class_2561.method_43470(value), x, y, color, false);
+        g.method_51433(mc.field_1772, value, x, y, color, false);
+
     }
 }
